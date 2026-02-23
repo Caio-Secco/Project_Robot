@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.7 on win32)" generated="2026-02-23T20:38:03.909006" rpa="false" schemaversion="5">
+<suite id="s1" name="Login Steps" source="c:\Users\COMERCIAL 2\Desktop\CAIO\caio\PROJETOS RICHARD\Robot_Projeto_Lume\test\login_steps.robot">
+<test id="s1-t1" name="Successful Login" line="12">
+<kw name="Open Browser" owner="SeleniumLibrary" type="SETUP">
+<msg time="2026-02-23T20:38:04.731225" level="INFO">Opening browser 'chrome' to base url 'None'.</msg>
+<arg>browser=chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-23T20:38:04.728299" elapsed="8.031538"/>
+</kw>
+<kw name="I navigate to the login page" owner="login_keywords">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-02-23T20:38:12.774711" level="INFO">Opening url 'https://www.saucedemo.com/'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-02-23T20:38:12.774200" elapsed="1.902861"/>
+</kw>
+<arg>${URL}</arg>
+<status status="PASS" start="2026-02-23T20:38:12.772785" elapsed="1.907435"/>
+</kw>
+<kw name="I input correct credentials" owner="login_keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=user-name</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-23T20:38:14.689298" elapsed="0.090677"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-23T20:38:14.781467" level="INFO">Typing text 'standard_user' into text field 'css=[data-test='username']'.</msg>
+<arg>css=[data-test='username']</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-23T20:38:14.780611" elapsed="0.292127"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-23T20:38:15.073936" level="INFO">Typing text 'secret_sauce' into text field 'css=[data-test='password']'.</msg>
+<arg>css=[data-test='password']</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-23T20:38:15.073360" elapsed="0.214613"/>
+</kw>
+<arg>${USERNAME}</arg>
+<arg>${PASSWORD}</arg>
+<status status="PASS" start="2026-02-23T20:38:14.688058" elapsed="0.600379"/>
+</kw>
+<kw name="I click on te login button" owner="login_keywords">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-02-23T20:38:15.292762" level="INFO">Clicking button 'css=[data-test='login-button']'.</msg>
+<arg>css=[data-test='login-button']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-23T20:38:15.292139" elapsed="0.292644"/>
+</kw>
+<status status="PASS" start="2026-02-23T20:38:15.290553" elapsed="0.294876"/>
+</kw>
+<kw name="I am able view the home page" owner="login_keywords">
+<kw name="Get Location" owner="SeleniumLibrary">
+<msg time="2026-02-23T20:38:15.635876" level="INFO">${location} = https://www.saucedemo.com/inventory.html</msg>
+<var>${location}</var>
+<doc>Returns the current browser window URL.</doc>
+<status status="PASS" start="2026-02-23T20:38:15.603856" elapsed="0.032443"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${location}</arg>
+<arg>https://www.saucedemo.com/inventory.html</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-23T20:38:15.636902" elapsed="0.000925"/>
+</kw>
+<status status="PASS" start="2026-02-23T20:38:15.602881" elapsed="0.035285"/>
+</kw>
+<status status="PASS" start="2026-02-23T20:38:04.726707" elapsed="10.937282"/>
+</test>
+<test id="s1-t2" name="Unsuccessful Login - No credentials" line="17">
+<kw name="Open Browser" owner="SeleniumLibrary" type="SETUP">
+<msg time="2026-02-23T20:38:15.670693" level="INFO">Opening browser 'chrome' to base url 'None'.</msg>
+<arg>browser=chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-23T20:38:15.670101" elapsed="2.883246"/>
+</kw>
+<kw name="I navigate to the login page" owner="login_keywords">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-02-23T20:38:18.562217" level="INFO">Opening url 'https://www.saucedemo.com/'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-02-23T20:38:18.561578" elapsed="1.744566"/>
+</kw>
+<arg>${URL}</arg>
+<status status="PASS" start="2026-02-23T20:38:18.560212" elapsed="1.746437"/>
+</kw>
+<kw name="I click on te login button" owner="login_keywords">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-02-23T20:38:20.315204" level="INFO">Clicking button 'css=[data-test='login-button']'.</msg>
+<arg>css=[data-test='login-button']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-23T20:38:20.313517" elapsed="0.351144"/>
+</kw>
+<status status="PASS" start="2026-02-23T20:38:20.311986" elapsed="0.352966"/>
+</kw>
+<kw name="I am able to see the expected error message" owner="login_keywords">
+<kw name="Wait Until Element Contains" owner="SeleniumLibrary">
+<arg>css=[data-test="error"]</arg>
+<arg>${ERROR_MESSAGE}</arg>
+<doc>Waits until the element ``locator`` contains ``text``.</doc>
+<status status="PASS" start="2026-02-23T20:38:20.671171" elapsed="0.080519"/>
+</kw>
+<arg>Epic sadface: Username is required</arg>
+<status status="PASS" start="2026-02-23T20:38:20.669726" elapsed="0.082591"/>
+</kw>
+<status status="PASS" start="2026-02-23T20:38:15.668720" elapsed="5.087482"/>
+</test>
+<test id="s1-t3" name="Unsuccessful Login - No password" line="22">
+<kw name="Open Browser" owner="SeleniumLibrary" type="SETUP">
+<msg time="2026-02-23T20:38:20.761674" level="INFO">Opening browser 'chrome' to base url 'None'.</msg>
+<arg>browser=chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-23T20:38:20.761267" elapsed="2.382819"/>
+</kw>
+<kw name="I navigate to the login page" owner="login_keywords">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-02-23T20:38:23.146765" level="INFO">Opening url 'https://www.saucedemo.com/'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-02-23T20:38:23.146197" elapsed="1.369786"/>
+</kw>
+<arg>${URL}</arg>
+<status status="PASS" start="2026-02-23T20:38:23.145290" elapsed="1.371238"/>
+</kw>
+<kw name="I input only the username" owner="login_keywords">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-23T20:38:24.523161" level="INFO">Typing text 'standard_user' into text field 'css=[data-test='username']'.</msg>
+<arg>css=[data-test='username']</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-23T20:38:24.522221" elapsed="0.468591"/>
+</kw>
+<arg>${USERNAME}</arg>
+<status status="PASS" start="2026-02-23T20:38:24.520147" elapsed="0.471351"/>
+</kw>
+<kw name="I click on te login button" owner="login_keywords">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-02-23T20:38:24.995245" level="INFO">Clicking button 'css=[data-test='login-button']'.</msg>
+<arg>css=[data-test='login-button']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-23T20:38:24.994522" elapsed="0.204735"/>
+</kw>
+<status status="PASS" start="2026-02-23T20:38:24.993430" elapsed="0.206215"/>
+</kw>
+<kw name="I am able to see the expected error message" owner="login_keywords">
+<kw name="Wait Until Element Contains" owner="SeleniumLibrary">
+<arg>css=[data-test="error"]</arg>
+<arg>${ERROR_MESSAGE}</arg>
+<doc>Waits until the element ``locator`` contains ``text``.</doc>
+<status status="PASS" start="2026-02-23T20:38:25.202924" elapsed="0.100026"/>
+</kw>
+<arg>Epic sadface: Password is required</arg>
+<status status="PASS" start="2026-02-23T20:38:25.202024" elapsed="0.101413"/>
+</kw>
+<status status="PASS" start="2026-02-23T20:38:20.760272" elapsed="4.550703"/>
+</test>
+<test id="s1-t4" name="Unsuccessful Login - No username" line="28">
+<kw name="Open Browser" owner="SeleniumLibrary" type="SETUP">
+<msg time="2026-02-23T20:38:25.323746" level="INFO">Opening browser 'chrome' to base url 'None'.</msg>
+<arg>browser=chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-23T20:38:25.323210" elapsed="2.770823"/>
+</kw>
+<kw name="I navigate to the login page" owner="login_keywords">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-02-23T20:38:28.097938" level="INFO">Opening url 'https://www.saucedemo.com/'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-02-23T20:38:28.097544" elapsed="2.167213"/>
+</kw>
+<arg>${URL}</arg>
+<status status="PASS" start="2026-02-23T20:38:28.096712" elapsed="2.169121"/>
+</kw>
+<kw name="I input only the password" owner="login_keywords">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-23T20:38:30.277020" level="INFO">Typing text 'secret_sauce' into text field 'css=[data-test='password']'.</msg>
+<arg>css=[data-test='password']</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-23T20:38:30.274523" elapsed="0.455431"/>
+</kw>
+<arg>${PASSWORD}</arg>
+<status status="PASS" start="2026-02-23T20:38:30.269921" elapsed="0.460718"/>
+</kw>
+<kw name="I click on te login button" owner="login_keywords">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-02-23T20:38:30.743048" level="INFO">Clicking button 'css=[data-test='login-button']'.</msg>
+<arg>css=[data-test='login-button']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-23T20:38:30.742650" elapsed="0.231131"/>
+</kw>
+<status status="PASS" start="2026-02-23T20:38:30.742014" elapsed="0.232154"/>
+</kw>
+<kw name="I am able to see the expected error message" owner="login_keywords">
+<kw name="Wait Until Element Contains" owner="SeleniumLibrary">
+<arg>css=[data-test="error"]</arg>
+<arg>${ERROR_MESSAGE}</arg>
+<doc>Waits until the element ``locator`` contains ``text``.</doc>
+<status status="PASS" start="2026-02-23T20:38:30.979895" elapsed="0.081009"/>
+</kw>
+<arg>Epic sadface: Username is required</arg>
+<status status="PASS" start="2026-02-23T20:38:30.979255" elapsed="0.082194"/>
+</kw>
+<status status="PASS" start="2026-02-23T20:38:25.322052" elapsed="5.741870"/>
+</test>
+<test id="s1-t5" name="Unsuccessful Login - Wrong credentials" line="34">
+<kw name="Open Browser" owner="SeleniumLibrary" type="SETUP">
+<msg time="2026-02-23T20:38:31.074572" level="INFO">Opening browser 'chrome' to base url 'None'.</msg>
+<arg>browser=chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-23T20:38:31.073664" elapsed="3.270277"/>
+</kw>
+<kw name="I navigate to the login page" owner="login_keywords">
+<kw name="Go To" owner="SeleniumLibrary">
+<msg time="2026-02-23T20:38:34.349688" level="INFO">Opening url 'https://www.saucedemo.com/'</msg>
+<arg>${URL}</arg>
+<doc>Navigates the current browser window to the provided ``url``.</doc>
+<status status="PASS" start="2026-02-23T20:38:34.349039" elapsed="9.873273"/>
+</kw>
+<arg>${URL}</arg>
+<status status="PASS" start="2026-02-23T20:38:34.347677" elapsed="9.881756"/>
+</kw>
+<kw name="I input wrong credentials" owner="login_keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=user-name</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-23T20:38:44.236050" elapsed="0.099079"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-23T20:38:44.336254" level="INFO">Typing text 'testecaio' into text field 'css=[data-test='username']'.</msg>
+<arg>css=[data-test='username']</arg>
+<arg>${WRONG_USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-23T20:38:44.335683" elapsed="0.381261"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-23T20:38:44.718734" level="INFO">Typing text 'passwordfail' into text field 'css=[data-test='password']'.</msg>
+<arg>css=[data-test='password']</arg>
+<arg>${WRONG_PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-23T20:38:44.717923" elapsed="0.148423"/>
+</kw>
+<arg>testecaio</arg>
+<arg>passwordfail</arg>
+<status status="PASS" start="2026-02-23T20:38:44.232843" elapsed="0.634029"/>
+</kw>
+<kw name="I click on te login button" owner="login_keywords">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-02-23T20:38:44.868872" level="INFO">Clicking button 'css=[data-test='login-button']'.</msg>
+<arg>css=[data-test='login-button']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-23T20:38:44.868432" elapsed="0.189194"/>
+</kw>
+<status status="PASS" start="2026-02-23T20:38:44.867895" elapsed="0.190404"/>
+</kw>
+<kw name="I am able to see the expected error message" owner="login_keywords">
+<kw name="Wait Until Element Contains" owner="SeleniumLibrary">
+<arg>css=[data-test="error"]</arg>
+<arg>${ERROR_MESSAGE}</arg>
+<doc>Waits until the element ``locator`` contains ``text``.</doc>
+<status status="PASS" start="2026-02-23T20:38:45.060983" elapsed="0.058723"/>
+</kw>
+<arg>Epic sadface: Username and password do not match any user in this service</arg>
+<status status="PASS" start="2026-02-23T20:38:45.059898" elapsed="0.060354"/>
+</kw>
+<status status="PASS" start="2026-02-23T20:38:31.072041" elapsed="14.049622"/>
+</test>
+<status status="PASS" start="2026-02-23T20:38:03.923036" elapsed="41.210530"/>
+</suite>
+<statistics>
+<total>
+<stat pass="5" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Login Steps" id="s1" pass="5" fail="0" skip="0">Login Steps</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
