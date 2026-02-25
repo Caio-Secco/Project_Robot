@@ -1,5 +1,6 @@
 *** Settings ***
 Library    SeleniumLibrary
+Variables    ../variables/variables.py
 
 
 *** Keywords ***
@@ -8,16 +9,14 @@ I navigate to the login page
     Go To   ${URL}
 
 I input correct credentials
-    [Arguments]    ${USERNAME}    ${PASSWORD}
     Wait Until Element Is Visible    id=user-name
-    Input Text      css=[data-test='username']       ${USERNAME}
-    Input Text      css=[data-test='password']       ${PASSWORD}
+    Input Text      css=[data-test='username']    ${LOGIN_DATA["correctData"]["username"]}
+    Input Text      css=[data-test='password']    ${LOGIN_DATA["correctData"]["password"]}
 
 I input wrong credentials
-    [Arguments]    ${WRONG_USERNAME}    ${WRONG_PASSWORD}
     Wait Until Element Is Visible    id=user-name
-    Input Text      css=[data-test='username']       ${WRONG_USERNAME}
-    Input Text      css=[data-test='password']       ${WRONG_PASSWORD}
+    Input Text      css=[data-test='username']       ${LOGIN_DATA["wrongData"]["username"]}
+    Input Text      css=[data-test='password']       ${LOGIN_DATA["wrongData"]["password"]}
 
 
 I click on te login button
@@ -29,14 +28,20 @@ I am able view the home page
     ...    #verificar se a location é igual a esperada
     ...    
 
-I am able to see the expected error message
-    [Arguments]    ${ERROR_MESSAGE}    #ARMAZENA O ERRO QUE ESTÁ NO SELETOR css=[data-test="error"]
-    Wait Until Element Contains      css=[data-test="error"]    ${ERROR_MESSAGE}    #PEGA A MENSAGEM DE ERRO E ARMAZENA ACIMA EM {ERROR_MESSAGE}
+I am able to see the expected error message for no credentials
+    Wait Until Element Contains      css=[data-test="error"]    ${ERROR_MESSAGES["noCredentials"]}
+
+I am able to see the expected error message for no username
+    Wait Until Element Contains      css=[data-test="error"]    ${ERROR_MESSAGES["noUsername"]}
+
+I am able to see the expected error message for no password
+    Wait Until Element Contains      css=[data-test="error"]    ${ERROR_MESSAGES["noPassword"]}
+
+I am able to see the expected error message for wrong credentials
+    Wait Until Element Contains      css=[data-test="error"]    ${ERROR_MESSAGES["wrongCredentials"]}
 
 I input only the username
-    [Arguments]    ${USERNAME}
-    Input Text    css=[data-test='username']    ${USERNAME}
+    Input Text    css=[data-test='username']    ${LOGIN_DATA["correctData"]["username"]}
 
 I input only the password
-    [Arguments]    ${PASSWORD}
-    Input Text                       css=[data-test='password']         ${PASSWORD}
+    Input Text                       css=[data-test='password']         ${LOGIN_DATA["correctData"]["password"]}
