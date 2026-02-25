@@ -1,238 +1,233 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.3.2 (Python 3.13.7 on win32)" generated="2026-02-25T18:35:57.651092" rpa="false" schemaversion="5">
+<robot generator="Robot 7.3.2 (Python 3.13.7 on win32)" generated="2026-02-25T19:03:14.932817" rpa="false" schemaversion="5">
 <suite id="s1" name="Login Steps" source="c:\Users\COMERCIAL 2\Desktop\CAIO\caio\PROJETOS RICHARD\Robot_Projeto_Lume\test\login_steps.robot">
 <kw name="Open Browser" owner="SeleniumLibrary" type="SETUP">
-<msg time="2026-02-25T18:35:58.290500" level="INFO">Opening browser 'edge' to base url 'None'.</msg>
+<msg time="2026-02-25T19:03:15.381361" level="INFO">Opening browser 'edge' to base url 'None'.</msg>
 <arg>browser=edge</arg>
 <doc>Opens a new browser instance to the optional ``url``.</doc>
-<status status="PASS" start="2026-02-25T18:35:58.289927" elapsed="1.995774"/>
+<status status="PASS" start="2026-02-25T19:03:15.381060" elapsed="2.221011"/>
 </kw>
-<test id="s1-t1" name="Successful Login" line="10">
+<test id="s1-t1" name="Successful Login" line="8">
 <kw name="I navigate to the login page" owner="login_keywords">
 <kw name="Go To" owner="SeleniumLibrary">
-<msg time="2026-02-25T18:36:00.294497" level="INFO">Opening url 'https://www.saucedemo.com/'</msg>
-<arg>${URL}</arg>
+<msg time="2026-02-25T19:03:17.606640" level="INFO">Opening url 'https://www.saucedemo.com/'</msg>
+<arg>${URL_DATA["baseUrl"]}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="PASS" start="2026-02-25T18:36:00.293553" elapsed="1.609381"/>
+<status status="PASS" start="2026-02-25T19:03:17.605558" elapsed="1.235981"/>
 </kw>
-<arg>${URL}</arg>
-<status status="PASS" start="2026-02-25T18:36:00.289346" elapsed="1.613995"/>
+<status status="PASS" start="2026-02-25T19:03:17.604717" elapsed="1.238306"/>
 </kw>
 <kw name="I input correct credentials" owner="login_keywords">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>id=user-name</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2026-02-25T18:36:01.905996" elapsed="0.061275"/>
+<status status="PASS" start="2026-02-25T19:03:18.852625" elapsed="0.081860"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-02-25T18:36:01.968966" level="INFO">Typing text 'standard_user' into text field 'css=[data-test='username']'.</msg>
+<msg time="2026-02-25T19:03:18.936785" level="INFO">Typing text 'standard_user' into text field 'css=[data-test='username']'.</msg>
 <arg>css=[data-test='username']</arg>
 <arg>${LOGIN_DATA["correctData"]["username"]}</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-02-25T18:36:01.967731" elapsed="0.232844"/>
+<status status="PASS" start="2026-02-25T19:03:18.935286" elapsed="0.310006"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-02-25T18:36:02.202149" level="INFO">Typing text 'secret_sauce' into text field 'css=[data-test='password']'.</msg>
+<msg time="2026-02-25T19:03:19.247732" level="INFO">Typing text 'secret_sauce' into text field 'css=[data-test='password']'.</msg>
 <arg>css=[data-test='password']</arg>
 <arg>${LOGIN_DATA["correctData"]["password"]}</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-02-25T18:36:02.201071" elapsed="0.245058"/>
+<status status="PASS" start="2026-02-25T19:03:19.246374" elapsed="0.156898"/>
 </kw>
-<status status="PASS" start="2026-02-25T18:36:01.905431" elapsed="0.541170"/>
+<status status="PASS" start="2026-02-25T19:03:18.851497" elapsed="0.552280"/>
 </kw>
 <kw name="I click on te login button" owner="login_keywords">
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-02-25T18:36:02.448569" level="INFO">Clicking button 'css=[data-test='login-button']'.</msg>
+<msg time="2026-02-25T19:03:19.405386" level="INFO">Clicking button 'css=[data-test='login-button']'.</msg>
 <arg>css=[data-test='login-button']</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-02-25T18:36:02.448108" elapsed="0.238361"/>
+<status status="PASS" start="2026-02-25T19:03:19.405006" elapsed="0.278154"/>
 </kw>
-<status status="PASS" start="2026-02-25T18:36:02.447479" elapsed="0.239862"/>
+<status status="PASS" start="2026-02-25T19:03:19.404421" elapsed="0.279284"/>
 </kw>
 <kw name="I am able view the home page" owner="login_keywords">
 <kw name="Get Location" owner="SeleniumLibrary">
-<msg time="2026-02-25T18:36:02.709240" level="INFO">${location} = https://www.saucedemo.com/inventory.html</msg>
+<msg time="2026-02-25T19:03:19.706322" level="INFO">${location} = https://www.saucedemo.com/inventory.html</msg>
 <var>${location}</var>
 <doc>Returns the current browser window URL.</doc>
-<status status="PASS" start="2026-02-25T18:36:02.692108" elapsed="0.017582"/>
+<status status="PASS" start="2026-02-25T19:03:19.685743" elapsed="0.020925"/>
 </kw>
 <kw name="Should Be Equal" owner="BuiltIn">
 <arg>${location}</arg>
 <arg>https://www.saucedemo.com/inventory.html</arg>
 <doc>Fails if the given objects are unequal.</doc>
-<status status="PASS" start="2026-02-25T18:36:02.710215" elapsed="0.000988"/>
+<status status="PASS" start="2026-02-25T19:03:19.707082" elapsed="0.000966"/>
 </kw>
-<status status="PASS" start="2026-02-25T18:36:02.690981" elapsed="0.020726"/>
+<status status="PASS" start="2026-02-25T19:03:19.684820" elapsed="0.023615"/>
 </kw>
-<status status="PASS" start="2026-02-25T18:36:00.286467" elapsed="2.430560"/>
+<status status="PASS" start="2026-02-25T19:03:17.602800" elapsed="2.113916"/>
 </test>
-<test id="s1-t2" name="Unsuccessful Login - No credentials" line="15">
+<test id="s1-t2" name="Unsuccessful Login - No credentials" line="13">
 <kw name="I navigate to the login page" owner="login_keywords">
 <kw name="Go To" owner="SeleniumLibrary">
-<msg time="2026-02-25T18:36:02.732234" level="INFO">Opening url 'https://www.saucedemo.com/'</msg>
-<arg>${URL}</arg>
+<msg time="2026-02-25T19:03:19.721608" level="INFO">Opening url 'https://www.saucedemo.com/'</msg>
+<arg>${URL_DATA["baseUrl"]}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="PASS" start="2026-02-25T18:36:02.731610" elapsed="0.113887"/>
+<status status="PASS" start="2026-02-25T19:03:19.720520" elapsed="0.120697"/>
 </kw>
-<arg>${URL}</arg>
-<status status="PASS" start="2026-02-25T18:36:02.730567" elapsed="0.115271"/>
+<status status="PASS" start="2026-02-25T19:03:19.719657" elapsed="0.122083"/>
 </kw>
 <kw name="I click on te login button" owner="login_keywords">
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-02-25T18:36:02.848286" level="INFO">Clicking button 'css=[data-test='login-button']'.</msg>
+<msg time="2026-02-25T19:03:19.847357" level="INFO">Clicking button 'css=[data-test='login-button']'.</msg>
 <arg>css=[data-test='login-button']</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-02-25T18:36:02.847611" elapsed="0.208368"/>
+<status status="PASS" start="2026-02-25T19:03:19.846083" elapsed="0.221967"/>
 </kw>
-<status status="PASS" start="2026-02-25T18:36:02.846811" elapsed="0.209880"/>
+<status status="PASS" start="2026-02-25T19:03:19.845032" elapsed="0.223580"/>
 </kw>
 <kw name="I am able to see the expected error message for no credentials" owner="login_keywords">
 <kw name="Wait Until Element Contains" owner="SeleniumLibrary">
 <arg>css=[data-test="error"]</arg>
 <arg>${ERROR_MESSAGES["noCredentials"]}</arg>
 <doc>Waits until the element ``locator`` contains ``text``.</doc>
-<status status="PASS" start="2026-02-25T18:36:03.059303" elapsed="0.072501"/>
+<status status="PASS" start="2026-02-25T19:03:20.071358" elapsed="0.053555"/>
 </kw>
-<status status="PASS" start="2026-02-25T18:36:03.058310" elapsed="0.073843"/>
+<status status="PASS" start="2026-02-25T19:03:20.069846" elapsed="0.055647"/>
 </kw>
-<status status="PASS" start="2026-02-25T18:36:02.728463" elapsed="0.404704"/>
+<status status="PASS" start="2026-02-25T19:03:19.718631" elapsed="0.407984"/>
 </test>
-<test id="s1-t3" name="Unsuccessful Login - No password" line="20">
+<test id="s1-t3" name="Unsuccessful Login - No password" line="18">
 <kw name="I navigate to the login page" owner="login_keywords">
 <kw name="Go To" owner="SeleniumLibrary">
-<msg time="2026-02-25T18:36:03.140613" level="INFO">Opening url 'https://www.saucedemo.com/'</msg>
-<arg>${URL}</arg>
+<msg time="2026-02-25T19:03:20.131661" level="INFO">Opening url 'https://www.saucedemo.com/'</msg>
+<arg>${URL_DATA["baseUrl"]}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="PASS" start="2026-02-25T18:36:03.140173" elapsed="0.126485"/>
+<status status="PASS" start="2026-02-25T19:03:20.131214" elapsed="0.094013"/>
 </kw>
-<arg>${URL}</arg>
-<status status="PASS" start="2026-02-25T18:36:03.138883" elapsed="0.128115"/>
+<status status="PASS" start="2026-02-25T19:03:20.130878" elapsed="0.095090"/>
 </kw>
 <kw name="I input only the username" owner="login_keywords">
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-02-25T18:36:03.271472" level="INFO">Typing text 'standard_user' into text field 'css=[data-test='username']'.</msg>
+<msg time="2026-02-25T19:03:20.228864" level="INFO">Typing text 'standard_user' into text field 'css=[data-test='username']'.</msg>
 <arg>css=[data-test='username']</arg>
 <arg>${LOGIN_DATA["correctData"]["username"]}</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-02-25T18:36:03.268941" elapsed="0.227033"/>
+<status status="PASS" start="2026-02-25T19:03:20.227890" elapsed="0.260361"/>
 </kw>
-<status status="PASS" start="2026-02-25T18:36:03.267862" elapsed="0.228352"/>
+<status status="PASS" start="2026-02-25T19:03:20.227233" elapsed="0.261358"/>
 </kw>
 <kw name="I click on te login button" owner="login_keywords">
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-02-25T18:36:03.498016" level="INFO">Clicking button 'css=[data-test='login-button']'.</msg>
+<msg time="2026-02-25T19:03:20.491343" level="INFO">Clicking button 'css=[data-test='login-button']'.</msg>
 <arg>css=[data-test='login-button']</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-02-25T18:36:03.497638" elapsed="0.083593"/>
+<status status="PASS" start="2026-02-25T19:03:20.490744" elapsed="0.103428"/>
 </kw>
-<status status="PASS" start="2026-02-25T18:36:03.497017" elapsed="0.084733"/>
+<status status="PASS" start="2026-02-25T19:03:20.489763" elapsed="0.104778"/>
 </kw>
 <kw name="I am able to see the expected error message for no password" owner="login_keywords">
 <kw name="Wait Until Element Contains" owner="SeleniumLibrary">
 <arg>css=[data-test="error"]</arg>
 <arg>${ERROR_MESSAGES["noPassword"]}</arg>
 <doc>Waits until the element ``locator`` contains ``text``.</doc>
-<status status="PASS" start="2026-02-25T18:36:03.583325" elapsed="0.021353"/>
+<status status="PASS" start="2026-02-25T19:03:20.596361" elapsed="0.023791"/>
 </kw>
-<status status="PASS" start="2026-02-25T18:36:03.582629" elapsed="0.022405"/>
+<status status="PASS" start="2026-02-25T19:03:20.595577" elapsed="0.024870"/>
 </kw>
-<status status="PASS" start="2026-02-25T18:36:03.137170" elapsed="0.468436"/>
+<status status="PASS" start="2026-02-25T19:03:20.129515" elapsed="0.491517"/>
 </test>
-<test id="s1-t4" name="Unsuccessful Login - No username" line="26">
+<test id="s1-t4" name="Unsuccessful Login - No username" line="24">
 <kw name="I navigate to the login page" owner="login_keywords">
 <kw name="Go To" owner="SeleniumLibrary">
-<msg time="2026-02-25T18:36:03.608025" level="INFO">Opening url 'https://www.saucedemo.com/'</msg>
-<arg>${URL}</arg>
+<msg time="2026-02-25T19:03:20.625474" level="INFO">Opening url 'https://www.saucedemo.com/'</msg>
+<arg>${URL_DATA["baseUrl"]}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="PASS" start="2026-02-25T18:36:03.607802" elapsed="0.067093"/>
+<status status="PASS" start="2026-02-25T19:03:20.624781" elapsed="0.075704"/>
 </kw>
-<arg>${URL}</arg>
-<status status="PASS" start="2026-02-25T18:36:03.607285" elapsed="0.067978"/>
+<status status="PASS" start="2026-02-25T19:03:20.623998" elapsed="0.076878"/>
 </kw>
 <kw name="I input only the password" owner="login_keywords">
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-02-25T18:36:03.677777" level="INFO">Typing text 'secret_sauce' into text field 'css=[data-test='password']'.</msg>
+<msg time="2026-02-25T19:03:20.704514" level="INFO">Typing text 'secret_sauce' into text field 'css=[data-test='password']'.</msg>
 <arg>css=[data-test='password']</arg>
 <arg>${LOGIN_DATA["correctData"]["password"]}</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-02-25T18:36:03.677070" elapsed="0.156872"/>
+<status status="PASS" start="2026-02-25T19:03:20.703579" elapsed="0.165501"/>
 </kw>
-<status status="PASS" start="2026-02-25T18:36:03.676596" elapsed="0.157729"/>
+<status status="PASS" start="2026-02-25T19:03:20.701848" elapsed="0.167681"/>
 </kw>
 <kw name="I click on te login button" owner="login_keywords">
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-02-25T18:36:03.837663" level="INFO">Clicking button 'css=[data-test='login-button']'.</msg>
+<msg time="2026-02-25T19:03:20.871794" level="INFO">Clicking button 'css=[data-test='login-button']'.</msg>
 <arg>css=[data-test='login-button']</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-02-25T18:36:03.837298" elapsed="0.096998"/>
+<status status="PASS" start="2026-02-25T19:03:20.871342" elapsed="0.108481"/>
 </kw>
-<status status="PASS" start="2026-02-25T18:36:03.836053" elapsed="0.098910"/>
+<status status="PASS" start="2026-02-25T19:03:20.870615" elapsed="0.109408"/>
 </kw>
 <kw name="I am able to see the expected error message for no username" owner="login_keywords">
 <kw name="Wait Until Element Contains" owner="SeleniumLibrary">
 <arg>css=[data-test="error"]</arg>
 <arg>${ERROR_MESSAGES["noUsername"]}</arg>
 <doc>Waits until the element ``locator`` contains ``text``.</doc>
-<status status="PASS" start="2026-02-25T18:36:03.937515" elapsed="0.026598"/>
+<status status="PASS" start="2026-02-25T19:03:20.981325" elapsed="0.038524"/>
 </kw>
-<status status="PASS" start="2026-02-25T18:36:03.936396" elapsed="0.028120"/>
+<status status="PASS" start="2026-02-25T19:03:20.980704" elapsed="0.039435"/>
 </kw>
-<status status="PASS" start="2026-02-25T18:36:03.606548" elapsed="0.358766"/>
+<status status="PASS" start="2026-02-25T19:03:20.622174" elapsed="0.398710"/>
 </test>
-<test id="s1-t5" name="Unsuccessful Login - Wrong credentials" line="32">
+<test id="s1-t5" name="Unsuccessful Login - Wrong credentials" line="30">
 <kw name="I navigate to the login page" owner="login_keywords">
 <kw name="Go To" owner="SeleniumLibrary">
-<msg time="2026-02-25T18:36:03.970190" level="INFO">Opening url 'https://www.saucedemo.com/'</msg>
-<arg>${URL}</arg>
+<msg time="2026-02-25T19:03:21.025290" level="INFO">Opening url 'https://www.saucedemo.com/'</msg>
+<arg>${URL_DATA["baseUrl"]}</arg>
 <doc>Navigates the current browser window to the provided ``url``.</doc>
-<status status="PASS" start="2026-02-25T18:36:03.969319" elapsed="0.074701"/>
+<status status="PASS" start="2026-02-25T19:03:21.024226" elapsed="0.074010"/>
 </kw>
-<arg>${URL}</arg>
-<status status="PASS" start="2026-02-25T18:36:03.968326" elapsed="0.076029"/>
+<status status="PASS" start="2026-02-25T19:03:21.023610" elapsed="0.074986"/>
 </kw>
 <kw name="I input wrong credentials" owner="login_keywords">
 <kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
 <arg>id=user-name</arg>
 <doc>Waits until the element ``locator`` is visible.</doc>
-<status status="PASS" start="2026-02-25T18:36:04.046075" elapsed="0.038294"/>
+<status status="PASS" start="2026-02-25T19:03:21.100678" elapsed="0.043123"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-02-25T18:36:04.085993" level="INFO">Typing text 'caio' into text field 'css=[data-test='username']'.</msg>
+<msg time="2026-02-25T19:03:21.144549" level="INFO">Typing text 'caio' into text field 'css=[data-test='username']'.</msg>
 <arg>css=[data-test='username']</arg>
 <arg>${LOGIN_DATA["wrongData"]["username"]}</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-02-25T18:36:04.084985" elapsed="0.143796"/>
+<status status="PASS" start="2026-02-25T19:03:21.144052" elapsed="0.183020"/>
 </kw>
 <kw name="Input Text" owner="SeleniumLibrary">
-<msg time="2026-02-25T18:36:04.230911" level="INFO">Typing text '123' into text field 'css=[data-test='password']'.</msg>
+<msg time="2026-02-25T19:03:21.328848" level="INFO">Typing text '123' into text field 'css=[data-test='password']'.</msg>
 <arg>css=[data-test='password']</arg>
 <arg>${LOGIN_DATA["wrongData"]["password"]}</arg>
 <doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
-<status status="PASS" start="2026-02-25T18:36:04.229610" elapsed="0.120417"/>
+<status status="PASS" start="2026-02-25T19:03:21.327514" elapsed="0.122209"/>
 </kw>
-<status status="PASS" start="2026-02-25T18:36:04.045307" elapsed="0.305081"/>
+<status status="PASS" start="2026-02-25T19:03:21.099940" elapsed="0.350091"/>
 </kw>
 <kw name="I click on te login button" owner="login_keywords">
 <kw name="Click Button" owner="SeleniumLibrary">
-<msg time="2026-02-25T18:36:04.352565" level="INFO">Clicking button 'css=[data-test='login-button']'.</msg>
+<msg time="2026-02-25T19:03:21.452223" level="INFO">Clicking button 'css=[data-test='login-button']'.</msg>
 <arg>css=[data-test='login-button']</arg>
 <doc>Clicks the button identified by ``locator``.</doc>
-<status status="PASS" start="2026-02-25T18:36:04.351873" elapsed="0.108547"/>
+<status status="PASS" start="2026-02-25T19:03:21.451660" elapsed="0.131026"/>
 </kw>
-<status status="PASS" start="2026-02-25T18:36:04.351244" elapsed="0.109632"/>
+<status status="PASS" start="2026-02-25T19:03:21.451104" elapsed="0.132144"/>
 </kw>
 <kw name="I am able to see the expected error message for wrong credentials" owner="login_keywords">
 <kw name="Wait Until Element Contains" owner="SeleniumLibrary">
 <arg>css=[data-test="error"]</arg>
 <arg>${ERROR_MESSAGES["wrongCredentials"]}</arg>
 <doc>Waits until the element ``locator`` contains ``text``.</doc>
-<status status="PASS" start="2026-02-25T18:36:04.463723" elapsed="0.046827"/>
+<status status="PASS" start="2026-02-25T19:03:21.586064" elapsed="0.022379"/>
 </kw>
-<status status="PASS" start="2026-02-25T18:36:04.463103" elapsed="0.047658"/>
+<status status="PASS" start="2026-02-25T19:03:21.584365" elapsed="0.024389"/>
 </kw>
-<status status="PASS" start="2026-02-25T18:36:03.967103" elapsed="0.544242"/>
+<status status="PASS" start="2026-02-25T19:03:21.022714" elapsed="0.586809"/>
 </test>
-<status status="PASS" start="2026-02-25T18:35:57.658884" elapsed="6.854548"/>
+<status status="PASS" start="2026-02-25T19:03:14.947188" elapsed="6.664955"/>
 </suite>
 <statistics>
 <total>

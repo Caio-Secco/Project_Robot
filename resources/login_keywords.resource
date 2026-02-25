@@ -5,8 +5,7 @@ Variables    ../variables/variables.py
 
 *** Keywords ***
 I navigate to the login page
-    [Arguments]    ${URL}
-    Go To   ${URL}
+    Go To   ${URL_DATA["baseUrl"]}
 
 I input correct credentials
     Wait Until Element Is Visible    id=user-name
